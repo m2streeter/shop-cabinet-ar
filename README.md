@@ -23,4 +23,4 @@ especially left vs. right side panels with dado cuts.
 Version 1: working. tested on iPhone AR
 - cabinet_box.usdz - assembled
 - cabinet_exploded.usdz -pieces pulled apart, dodoes visible
-- cabinet_animated.usdz - assembled, then slides apart
+- cabinet_animated.usdz - assembled, then slides apart and reassembles
