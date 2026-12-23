@@ -4,7 +4,7 @@ An AR model to help shop members see how a cabinet is cut and assembled,
 especially left vs. right side panels with dado cuts.
 
 ## The lesson
-- Left panel is blue, right panel is orange
+- Left panel is blue, right panel is purple
 - Dadoes go on the INSIDE faces
 - Left and right are mirror images, not copies
 
@@ -20,4 +20,5 @@ especially left vs. right side panels with dado cuts.
 - screenshots/ - phone screenshots of the AR model
 
 ## Status
-Version 1: static exploded model, coming soon
+Version 1: working.
+Assembled and exploded USDZ file in usd/, tested on iPhone AR
