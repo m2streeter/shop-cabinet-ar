@@ -20,5 +20,7 @@ especially left vs. right side panels with dado cuts.
 - screenshots/ - phone screenshots of the AR model
 
 ## Status
-Version 1: working.
-Assembled and exploded USDZ file in usd/, tested on iPhone AR
+Version 1: working. tested on iPhone AR
+- cabinet_box.usdz - assembled
+- cabinet_exploded.usdz -pieces pulled apart, dodoes visible
+- cabinet_animated.usdz - assembled, then slides apart
